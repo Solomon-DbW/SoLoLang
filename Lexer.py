@@ -1,0 +1,4 @@
+class Lexer:
+    def __init__ (self):
+        self.tokens = ["DATATYPE", "IDENTIFIER", "ASSIGNMENT", "IF", "ELSE IF", "ELSE", "COLON", "ENDLINE", "INDENT", "PRINT", "LEFTBRACKET", "RIGHTBRACKET"] # ENDLINE = ';', IDENTIFIER = variable name, INDENT = TAB or 4 spaces
+
