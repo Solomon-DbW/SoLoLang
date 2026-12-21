@@ -1,10 +1,15 @@
 class Lexer:
-    def __init__ (self):
-        self.tokens = ["DATATYPE", "IDENTIFIER", "ASSIGNMENT", "IF", "ELSE IF", "ELSE", "COLON", "ENDLINE", "INDENT", "PRINT", "LEFTBRACKET", "RIGHTBRACKET", "LEFTQUOT", "RIGHTQUOT"] # ENDLINE = ';', IDENTIFIER = variable name, INDENT = TAB or 4 spaces
-        self.dataTypes = ["INT", "STRING", "DECIMAL"]
-
-    def tokenise(self, inputText):
+    def __init__(self, text):
+        self.text   = text
+        self.idx    = 0
         self.tokens = []
-        self.atSemiColon = False
-        self.currentIndex = 0
-        self.currentToken = ""
+        self.char   = self.text[self.idx]
+        self.token  = None
+
+    def tokenise(self):
+        while self.idx < len(self.text):
+            print(self.idx)
+            self.idx += 1
+
+lexer = Lexer("5 + 3")
+lexer.tokenise()
